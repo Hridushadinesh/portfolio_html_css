@@ -1,0 +1,92 @@
+#h1{
+    text-align: center;
+    
+}
+
+.box1{
+    text-align: center;
+    
+}
+
+
+.img{
+   
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    text-align: center;
+    
+}
+
+/* 
+#ab{
+
+    border:2px solid black;
+    padding: 12px;
+    
+    
+
+}
+
+#ts{
+
+    border:2px solid black;
+    padding: 12px;
+    
+    
+
+}
+
+#eq{
+
+    border:2px solid black;
+    padding: 12px;
+    
+    
+
+}
+
+
+a:link{
+    color: blue;
+}
+
+a:visited{
+    color: blue;
+/* }
+body{
+    /* background-image: linear-gradient(to left,blue,lightblue,white); */
+    /* background-image: url(cs.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    /* opacity: 0.2; */
+
+
+
+ body{
+    background-image: linear-gradient(to right,rgb(242, 242, 251), lightblue, white);
+ }
+
+#gt{
+
+    border:2px solid ;
+    padding: 2px;
+    margin: 2px;
+    text-align: center;
+    
+    
+
+} 
+
+#connect{
+
+    border:2px solid ;
+    padding: 2px; 
+    margin: 2px;
+    text-align: center;
+    
+    
+
+} 
